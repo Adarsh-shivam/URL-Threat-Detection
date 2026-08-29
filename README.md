@@ -6,11 +6,11 @@ A machine learning-based system for identifying and classifying potentially mali
 
 ## Overview
 
-**URL Threat Detection** is a cybersecurity project focused on detecting phishing and malicious websites through machine learning.
+URL Threat Detection is a machine learning–based cybersecurity system designed to identify and classify phishing, malicious, and legitimate URLs. The project focuses on extracting discriminative characteristics from URLs and associated webpage metadata to detect potential threats using data-driven classification techniques.
 
-The system analyzes characteristics of URLs and associated webpage information to distinguish between legitimate and potentially harmful websites. Multiple machine learning approaches are implemented and evaluated to compare their effectiveness for URL threat classification.
+The system implements an end-to-end URL threat classification pipeline, including data preprocessing, feature engineering, exploratory data analysis (EDA), feature selection, model training, and performance evaluation. Multiple machine learning algorithms are developed and benchmarked to analyze their effectiveness in distinguishing malicious URLs from legitimate web resources.
 
-The project combines **feature engineering, exploratory data analysis, and machine learning** to build a systematic approach for detecting URL-based threats.
+Key aspects of the project include URL-based feature extraction, statistical analysis, classification modeling, and comparative evaluation using standard machine learning metrics. The overall objective is to develop a scalable and systematic approach for automated phishing and malicious URL detection, with an emphasis on model performance, feature importance, and reliable threat classification.
 
 ---
 
